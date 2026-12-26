@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="repository.asylumbyte" name="Asylum-byte Repo (inoffiziell)" version="1.0.0" provider-name="Asylum-byte">
+  <extension point="xbmc.addon.repository" name="Asylum-byte Repo (inoffiziell)">
+    <dir>
+      <info compressed="false">https://asylum-byte.github.io/kodi-repo/zips/addons.xml</info>
+      <checksum>https://asylum-byte.github.io/kodi-repo/zips/addons.xml.md5</checksum>
+      <datadir zip="true">https://asylum-byte.github.io/kodi-repo/zips/</datadir>
+      <hashes>false</hashes>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="de_DE">Inoffizielles Repo mit Fix für TMDb Helper</summary>
+    <summary lang="en_GB">Unofficial repository with a fix for TMDb Helper</summary>
+    <description lang="de_DE">Enthält eine inoffizielle Version von TMDb Helper mit einem Fix für endloses Laden. Das Original ist von jurialmunkey. Bitte Probleme mit dieser Version nicht bei ihm melden.</description>
+    <description lang="en_GB">Contains an unofficial build of TMDb Helper with a fix for endless loading. The original is by jurialmunkey. Please do not report problems with this build to him.</description>
+    <platform>all</platform>
+    <license>GPL-3.0-or-later</license>
+    <source>https://github.com/Asylum-byte/kodi-repo</source>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon>
