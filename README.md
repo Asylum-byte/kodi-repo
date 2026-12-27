@@ -16,6 +16,7 @@ Inoffizielles Kodi-Repo mit einem Fix für TMDb Helper 6.22.9 (endloses Laden be
 
 - **TMDb Helper:** geändert, [Quellcode](https://github.com/Asylum-byte/plugin.video.themoviedb.helper/tree/community-6.22.9)
 - **Claude Diagnose:** eigenes Addon, Testversion. Braucht einen eigenen, kostenpflichtigen API-Schlüssel von Anthropic
+- **Trailer-Brücke:** eigenes Addon, Testversion. Automatische Trailer auf Deutsch von Filmstarts.de für den Skin Arctic: Zephyr - Reloaded 3.0.3. Ändert nach Rückfrage drei Skin-Dateien
 - **script.module.jurialmunkey und script.module.infotagger:** unverändert von [jurialmunkey](https://github.com/jurialmunkey)
 - **Versionen mit `+fix`:** inoffiziell geändert. Was geändert wurde, steht in der ZIP in `FORK_NOTICE.md`
 
