@@ -69,10 +69,11 @@
 - Ratings cache retries entries with missing provider values, and rolls back if a save fails
 - Monitor polling pauses while Kine has the GUI suspended</news>
 </extension>
-</addon><addon id="plugin.video.trailerbruecke" name="Trailer-Brücke" version="1.0.0" provider-name="Asylum-byte">
+</addon><addon id="plugin.video.trailerbruecke" name="Trailer-Brücke" version="1.1.0" provider-name="Asylum-byte">
   <requires>
     <import addon="xbmc.python" version="3.0.1" />
     <import addon="script.module.certifi" version="2020.12.5" />
+    <import addon="plugin.video.filmstarts" version="1.1.8" optional="true" />
   </requires>
   <extension point="xbmc.python.pluginsource" library="plugin.py">
     <provides>video</provides>
@@ -81,10 +82,11 @@
   <extension point="xbmc.addon.metadata">
     <summary lang="de_DE">Automatische Trailer auf Deutsch, ohne YouTube</summary>
     <summary lang="en_GB">Automatic trailers in German, without YouTube</summary>
-    <description lang="de_DE">Sucht im Hintergrund den deutschen Trailer zum markierten Film bei Filmstarts.de. Gibt es dort keinen, spielt der Skin wie bisher den Trailer von YouTube. Für die automatischen Trailer im Skin "Arctic: Zephyr - Reloaded" 3.0.3.</description>
+    <description lang="de_DE">Sucht im Hintergrund den deutschen Trailer zum markierten Film bei Filmstarts.de. Das Addon FILMSTARTS.de (Kodinerds-Repo) spielt ihn ab. Gibt es dort keinen, spielt der Skin wie bisher den Trailer von YouTube. Für die automatischen Trailer im Skin "Arctic: Zephyr - Reloaded" 3.0.3.</description>
     <description lang="en_GB">Looks up the German trailer of the focused movie on Filmstarts.de in the background. Without one, the skin plays the YouTube trailer as before. For the automatic trailers of the skin "Arctic: Zephyr - Reloaded" 3.0.3.</description>
     <disclaimer lang="de_DE">Inoffizielles Privatprojekt, nicht von Filmstarts.de, Dailymotion oder Kodi.</disclaimer>
-    <news>1.0.0: Erste Version.</news>
+    <news>1.1.0: FILMSTARTS.de spielt die Trailer ab. YouTube lässt sich abschalten. Findet mehr Filme.
+1.0.0: Erste Version.</news>
     <platform>all</platform>
     <license>GPL-3.0-or-later</license>
     <assets><icon>icon.png</icon></assets>
