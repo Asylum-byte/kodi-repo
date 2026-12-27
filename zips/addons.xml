@@ -69,7 +69,7 @@
 - Ratings cache retries entries with missing provider values, and rolls back if a save fails
 - Monitor polling pauses while Kine has the GUI suspended</news>
 </extension>
-</addon><addon id="script.claude.diagnose" name="Claude Diagnose" version="1.0.1" provider-name="Asylum-byte">
+</addon><addon id="script.claude.diagnose" name="Claude Diagnose" version="2.0.0" provider-name="Asylum-byte">
   <requires>
     <import addon="xbmc.python" version="3.0.1" />
     <import addon="script.module.certifi" version="2020.12.5" />
@@ -80,10 +80,10 @@
   <extension point="xbmc.addon.metadata">
     <summary lang="de_DE">Findet Fehler in Kodi und Addons mit Claude</summary>
     <summary lang="en_GB">Finds faults in Kodi and add-ons with Claude</summary>
-    <description lang="de_DE">Liest Log, Einstellungen und Addon-Code, sucht mit Claude die Ursache und schreibt eine einfache Anleitung. Version 1 ändert nichts an Kodi. Benötigt einen eigenen API-Schlüssel von Anthropic (kostenpflichtig).</description>
-    <description lang="en_GB">Reads the log, settings and add-on code, finds the cause with Claude and writes a simple guide. Version 1 changes nothing in Kodi. Needs your own Anthropic API key (paid).</description>
+    <description lang="de_DE">Liest Log, Einstellungen und Addon-Code, sucht mit Claude die Ursache und schreibt eine einfache Anleitung. Ändert Einstellungen nur nach deiner Freigabe und kann sie zurücksetzen. Benötigt einen eigenen API-Schlüssel von Anthropic (kostenpflichtig).</description>
+    <description lang="en_GB">Reads the log, settings and add-on code, finds the cause with Claude and writes a simple guide. Changes settings only after your approval and can undo them. Needs your own Anthropic API key (paid).</description>
     <disclaimer lang="de_DE">Inoffizielles Privatprojekt, nicht von Anthropic oder Kodi. Bei einer Diagnose werden Teile von Log und Addon-Code an die Claude-API gesendet.</disclaimer>
-    <news>1.0.1: Liest auch Addons mit fehlerhafter Einstellungsdatei. Lange Fragen sind vollständig lesbar.</news>
+    <news>2.0.0: Archiv mit Suche. Lösungen auf Knopfdruck anwenden und rückgängig machen. Bekannte Lösungen werden zuerst vorgeschlagen.</news>
     <platform>all</platform>
     <license>GPL-3.0-or-later</license>
     <assets><icon>icon.png</icon></assets>
