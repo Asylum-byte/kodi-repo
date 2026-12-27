@@ -8,7 +8,6 @@ Inoffizielles Kodi-Repo mit eigenen Addons. Der frühere Fix für TMDb Helper wu
 | Addon | Version | Entwickler |
 | --- | --- | --- |
 | Asylum-byte Repo (inoffiziell) | 1.0.0 | Asylum-byte |
-| TMDb Helper | 6.22.9+fix.1 | jurialmunkey |
 | Trailer-Brücke | 1.1.1 | Asylum-byte |
 | Claude Diagnose | 2.2.1 | Asylum-byte |
 | InfoTagger | 0.1.0 | jurialmunkey |
