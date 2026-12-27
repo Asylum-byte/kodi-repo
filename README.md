@@ -9,7 +9,7 @@ Inoffizielles Kodi-Repo mit einem Fix für TMDb Helper 6.22.9 (endloses Laden be
 | --- | --- | --- |
 | Asylum-byte Repo (inoffiziell) | 1.0.0 | Asylum-byte |
 | TMDb Helper | 6.22.9+fix.1 | jurialmunkey |
-| Claude Diagnose | 2.1.0 | Asylum-byte |
+| Claude Diagnose | 2.1.1 | Asylum-byte |
 | InfoTagger | 0.1.0 | jurialmunkey |
 | jurialmunkey common | 0.2.41 | jurialmunkey |
 <!-- /versionen -->
